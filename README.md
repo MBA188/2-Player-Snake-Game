@@ -90,5 +90,3 @@ Snake
 **MBA188**
 BSCS Student
 Learning C++ and Data Structures
-
-```
